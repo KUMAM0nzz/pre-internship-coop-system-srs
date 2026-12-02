@@ -1,0 +1,6 @@
+{
+  "name": "Pre-Internship & Coop System SRS",
+  "description": "ข้อกำหนดความต้องการซอฟต์แวร์ (SRS) ระบบบริหารจัดการรายวิชาเตรียมฝึกงานและสหกิจศึกษา คณะเทคโนโลยีสารสนเทศและการสื่อสาร มหาวิทยาลัยพะเยา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
